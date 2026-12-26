@@ -56,6 +56,7 @@ If you're unsure whether this mod is allowed on a server, it is recommended that
 
 | Minecraft |   Fabric   |    Quilt    |   Forge    |  NeoForge   |
 |:---------:|:----------:|:-----------:|:----------:|:-----------:|
+| **26.4**  | ✅(1.2.62) |     ⏳⁶     |     ❌     | ✅(1.2.62)  |
 | **26.3**  | ✅(1.2.32) | ✅(1.2.32)⁵ |     ❌     | ✅(1.2.32)  |
 | **26.2**  | ✅(1.2.31) | ✅(1.2.31)⁴ |     ❌     | ✅(1.2.31)  |
 |  26.1.2   | ✅(1.2.30) | ✅(1.2.30)³ |     ❌     | ✅(1.2.30)  |
@@ -101,6 +102,7 @@ Notes:
 - ³: **From 26.1 to 26.1.2 [Quilt]** users should use Quilt 0.30.0-beta.4 or above since mod menu now requires Fabric 0.18.4
 - ⁴: **From 26.2 [Quilt]** users should use Quilt 0.30.0-beta.8 or above for mod menu to work
 - ⁵: **From 26.3 [Quilt]** users should use Quilt 0.30.2-beta.1 or above for the mod to work
+- ⁶: **From 26.4 [Quilt]** is not supported yet since no Quilt Loader release supports mods that require Fabric Loader 0.20.0
 
 [fabric]: https://fabricmc.net
 [quilt]: https://quiltmc.org
